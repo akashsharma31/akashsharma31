@@ -21,7 +21,9 @@ I also build the small, tested Python tools that make that work repeatable. Ever
 
 **LLM evaluation and auditing.** Reasoning quality, factual accuracy and domain relevance. Hallucination detection, bias and failure-mode analysis, SFT and RLHF-style feedback, prompt engineering and response tuning.
 
-**Benchmarks and agent tasks.** Authored Python / Jupyter scientific-coding tasks (golden solutions, unit tests, per-step rubrics, novelty and reproducibility checks), terminal-based tasks for coding agents, long-horizon coding-agent evaluations, and domain multiple-choice items in mechanical engineering.
+**Scientific-coding benchmarks.** Authored and reviewed Python / Jupyter notebooks in computational physics and materials science: golden reference solutions, unit tests and per-sub-problem rubrics, pass rates calibrated against model-failure targets, test suites hardened with mutation testing, and strict reproducibility and self-containedness.
+
+**Agent tasks.** Built command-line tasks for coding agents as containerised Docker environments with task specifications, reference solution scripts and pytest verification suites, calibrated to expose long-horizon and error-recovery failures. Evaluated long-horizon coding-agent runs for progress, regressions and code quality, and wrote mechanical-engineering multiple-choice items with distractors built from common calculation mistakes.
 
 **Agents and multimodal data.** Evaluated web-browsing agents for retrieval accuracy and reasoning flow. Annotated image, PDF and video data for multimodal training.
 
