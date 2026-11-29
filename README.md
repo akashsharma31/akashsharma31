@@ -48,6 +48,9 @@ I also build the small, tested Python tools that make that work repeatable. Ever
 | [web-agent-eval](https://github.com/akashsharma31/web-agent-eval) | Scores logged web-browsing agent trajectories: answer correctness, required sources visited, loops, and answers given without evidence |
 | [annotation-qc](https://github.com/akashsharma31/annotation-qc) | Quality checks for image-box and video-segment annotation exports, with IoU-based agreement between annotators |
 | [notebook-eval-tasks](https://github.com/akashsharma31/notebook-eval-tasks) | Template and checker for scientific-coding evaluation tasks: problem, golden solution, unit tests, rubric and notebook, with two worked examples |
+| [terminal-task-kit](https://github.com/akashsharma31/terminal-task-kit) | Template, linter and Docker runner for terminal-based coding-agent tasks: the oracle must pass, doing nothing must fail. Three example tasks |
+| [long-horizon-eval](https://github.com/akashsharma31/long-horizon-eval) | Milestone scoring for long agent runs: partial credit, where the run first went wrong, late regressions, stalls and budget overruns |
+| [mechanical-mcq-bench](https://github.com/akashsharma31/mechanical-mcq-bench) | 40 original mechanical-engineering MCQs with distractors built from real mistakes, every numeric key checked by code, plus item-writing lint and item analysis |
 
 **Training data**
 
